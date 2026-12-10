@@ -1,0 +1,23 @@
+{
+  "versionCode": 301,
+  "versionName": "0.22.47-poc",
+  "url": "https://github.com/5townsdispatch-eng/Chaverim-Radio-Updates-test/releases/download/v0.22.47-poc/v0.22.47-poc-Chaverim-Radio.apk",
+  "sizeBytes": 110743622,
+  "sha256": "038729b090931ac962a5782707526b73f8e6e9e08e47c6d0940c781bf87618af",
+  "radios": [
+    "7a1bdb1a01ad",
+    "d8d61eced016",
+    "5d8699ac0097",
+    "2ce6ac5f2f6f",
+    "0ef511d9a3ab",
+    "afbc340d0a33",
+    "dc83fe0d19f3",
+    "9a44b7145746",
+    "fe3cf2418c0b",
+    "1a9c8923afe0",
+    "29f758f2c993",
+    "8ceb83f07845",
+    "72dc6c9100a7"
+  ],
+  "notes": "Updates now come from a new address (nothing for you to do). Also: on the S380, if pressing the big PTT pulls Chaverim Radio over another app, the radio steps back out of the way, and there is an optional Group mode in Options (off by default)."
+}
